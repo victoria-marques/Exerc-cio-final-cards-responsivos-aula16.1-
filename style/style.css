@@ -1,0 +1,16 @@
+
+/* Passo A: Reset e Estrutura Grid Principal */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    display: grid;
+    grid-template-columns: 220px, 1fr, 1fr, 1fr;
+    
+}
+
+
